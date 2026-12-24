@@ -118,7 +118,7 @@
 
 ### 89c
 
-**Phaedo (continuing):** “‘And if I were you and the argument escaped me, I would swear an oath like the Argives: not to grow my hair again before I had won a rematch against Simmias’ and Cebes’ argument.’
+**Socrates (continuing, as reported by Phaedo):** “‘And if I were you and the argument escaped me, I would swear an oath like the Argives: not to grow my hair again before I had won a rematch against Simmias’ and Cebes’ argument.’
 
 “‘But,’ I said, ‘not even Heracles, they say, can fight two at once.’”
 
@@ -132,7 +132,7 @@
 
 ### 89d
 
-**Phaedo (continuing):** “‘That we do not become haters of argument, as people become haters of human beings. No greater evil can happen to someone than to hate arguments. Hating argument and hating people arise in the same way. Hatred of people comes from trusting someone too completely, without skill, and thinking that person entirely truthful, sound, and trustworthy; then, a little later, finding that the person is wicked and untrustworthy—and then the same with someone else. When someone has suffered this often, especially at the hands of those he thought—’”
+**Socrates (as reported by Phaedo):** “‘That we do not become haters of argument, as people become haters of human beings. No greater evil can happen to someone than to hate arguments. Hating argument and hating people arise in the same way. Hatred of people comes from trusting someone too completely, without skill, and thinking that person entirely truthful, sound, and trustworthy; then, a little later, finding that the person is wicked and untrustworthy—and then the same with someone else. When someone has suffered this often, especially at the hands of those he thought—’”
 
 ### 89e
 
@@ -146,7 +146,7 @@
 
 ### 90a
 
-**Phaedo (continuing):** “‘—he would have judged things as they are: that the very good and the very bad are both quite few, while those in between are numerous.’
+**Socrates (continuing, as reported by Phaedo):** “‘—he would have judged things as they are: that the very good and the very bad are both quite few, while those in between are numerous.’
 
 “‘What do you mean?’ I asked.
 
@@ -156,7 +156,7 @@
 
 ### 90b
 
-**Phaedo (continuing):** “‘And do you think, if a contest in wickedness were announced, that very few would also appear first in that?’”
+**Socrates (as reported by Phaedo):** “‘And do you think, if a contest in wickedness were announced, that very few would also appear first in that?’”
 
 **Phaedo (continuing):** “‘That is likely,’ I said.
 
