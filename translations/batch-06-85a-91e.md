@@ -154,7 +154,7 @@
 
 “‘You speak very truly,’ I said.
 
-“‘Wouldn’t it be a pitiful state,’ he said, ‘if there is some true, stable argument that can be understood, but then, because a person encounters arguments of this sort—the very same ones seeming sometimes true and sometimes not—he blames neither himself nor his own lack of skill—’”
+“‘Wouldn’t it be a pitiful state, Phaedo,’ he said, ‘if there is some true, stable argument that can be understood, but then, because a person encounters arguments of this sort—the very same ones seeming sometimes true and sometimes not—he blames neither himself nor his own lack of skill—’”
 
 ### 90d
 

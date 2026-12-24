@@ -21,3 +21,6 @@
 | 114d | The XML has a numbered `unit="section"` milestone but omits `resp="Stephanus"`. | Include `### 114d` in the batch heading sequence. | The numbered milestone is part of the source section structure even without the response attribute. |
 | 115e–116a | Socrates’ burial instruction starts after the 115e milestone and continues across 116a. | Continue “But you should be confident and say that you are burying my body, and bury it—” at 116a. | Aligns the final instruction with the XML milestone and clarifies the speaker. |
 | 118a | The source gives Socrates’ final instruction to pay a cock to Asclepius without explaining its meaning. | Translate the words plainly and leave the reason unexplained. | Avoids adding an interpretation absent from the dialogue. |
+| 90c | Vocative ὦ Φαίδων. | “Wouldn’t it be a pitiful state, Phaedo,” | Corrected 2026-12-24; the name had been left out. |
+| 116c | οἶσθα γὰρ ἃ ἦλθον ἀγγέλλων had been left out. | “for you know what I have come to tell you” | Corrected 2026-12-24. |
+| 118a | καὶ αὐτὸς ἥπτετο does not name its subject. | “The man himself touched him and said” | Changed 2026-12-24 from “Socrates himself touched it.” The attendant is conducting the examination, and the next words speak of Socrates in the third person. A judgment, not a certainty. |
