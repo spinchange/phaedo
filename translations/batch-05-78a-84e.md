@@ -226,7 +226,7 @@
 
 ### 83b
 
-**Socrates (continuing):** —and to trust no one else, but itself alone, whenever, by itself, it understands something that is itself by itself among the things that are. Whatever it examines through other means, in other things, as one thing existing in another, it must consider nothing true. What is of that sort is perceptible and visible; what the soul itself sees is intelligible and invisible. The soul of the true philosopher, believing it must not oppose this release, therefore abstains, as far as it can, from pleasures, desires, and pains. [The source marks “and fears” as deleted here.]
+**Socrates (continuing):** —and to trust no one else, but itself alone, whenever, by itself, it understands something that is itself by itself among the things that are. Whatever it examines through other means, in other things, as one thing existing in another, it must consider nothing true. What is of that sort is perceptible and visible; what the soul itself sees is intelligible and invisible. The soul of the true philosopher, believing it must not oppose this release, therefore abstains, as far as it can, from pleasures, desires, and pains.
 
 ### 83c
 
@@ -285,5 +285,5 @@ None unresolved.
 - *Ousia* at 78d is rendered “reality”; “being” is another possible choice, but “reality” keeps the contrast with particular visible things clear in this passage.
 - *Phronēsis* at 79d is rendered “wisdom,” following the glossary’s option for a philosophical condition or aim.
 - At 82b, *dēmotikē kai politikē aretē* is “popular and civic virtue,” contrasted with virtue arising from philosophy and understanding.
-- The source deletes “and fears” at 83b; excluded from the translation and noted inline. At 84b it deletes a phrase equivalent to “having practiced these things”; excluded from the main text.
+- The source deletes “and fears” at 83b; excluded from the translation and noted here. At 84b it deletes a phrase equivalent to “having practiced these things”; excluded from the main text.
 - Sentence continues across the 84e/85a boundary: the 84e text ends “sing, and even in—”; batch 6 should begin by completing this as “the time before, they sing then most of all and most beautifully...” before the next sentence (“But people...” ).

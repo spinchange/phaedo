@@ -2,7 +2,7 @@
 
 ### 73a
 
-**Socrates (continuing):** “—so in this respect too the soul seems to be immortal.”
+**Cebes (continuing):** “—so in this respect too the soul seems to be immortal.”
 
 Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do not remember them very well just now.”
 
@@ -113,8 +113,6 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 “Well then, have we too had this experience with equal things and the Equal itself, or have we not?”
 
 “We certainly have.”
-
-*Text note:* The source marks the word “equal” after “cannot be like it” as deleted; it is not included in the translated text.
 
 ### 75a
 
@@ -263,4 +261,4 @@ None.
 - **Equal itself / the Equal:** Capitalized when the dialogue treats Equality as a reality distinct from sensible equal things. “Form” is not inserted where the Greek names the reality without that label.
 - **recollection:** Used for *anamnēsis* and related verbs; “learning” remains distinct as the later recovery of prior knowledge.
 - **reality:** Renders *ousia* at 76c in the phrase about the Beautiful, the Good, and “every such reality.”
-- At 74e, the source marks a second “equal” (*ison*) after “cannot be like it” as deleted; it is omitted in the main text and recorded in the text note.
+- At 74e, the source marks a second “equal” (*ison*) after “cannot be like it” as deleted; it is omitted in the main text and recorded here.

@@ -28,7 +28,7 @@ def inline(text: str) -> str:
 
 def read_batch(path: Path) -> tuple[str, list[tuple[str, str]]]:
     raw = path.read_text(encoding="utf-8")
-    body = raw.split("\n## Queries", 1)[0].strip()
+    body = re.split(r"(?m)^## ", raw, maxsplit=1)[0].strip()  # everything after is working notes
     groups = re.split(r"(?m)^### (\d+[a-e])\s*$", body)
     sections: list[tuple[str, str]] = []
     for i in range(1, len(groups), 2):

@@ -16,11 +16,11 @@
 
 **Socrates (continuing):** “—not even a comic poet—would say that I’m chattering idly or making arguments about things that don’t concern us. If that seems right, then we should investigate.
 
-“Let us examine the question this way: are the souls of people who have died in Hades, or are they not? There is an old account that we remember: souls go from here to there, and then return here again and are born from the dead. If this is so, and the living are born again from those who have died, what else could our souls be there—”
+“Let us examine the question this way: are the souls of people who have died in Hades, or are they not? There is an old account that we remember: souls go from here to there, and then return here again and are born from the dead. If this is so, and the living are born again from those who have died, must not our souls—”
 
 ### 70d
 
-**Socrates (continuing):** “—but souls? For surely they could not be born again if they did not exist. This would be adequate proof that this is so, if it became clear in fact that the living come from nowhere else than from the dead. But if that is not so, we would need another argument.”
+**Socrates (continuing):** “—exist there? For surely they could not be born again if they did not exist. This would be adequate proof that this is so, if it became clear in fact that the living come from nowhere else than from the dead. But if that is not so, we would need another argument.”
 
 **Cebes:** “Quite so.”
 
@@ -162,11 +162,10 @@
 
 **Socrates (continuing):** “—exist.”
 
-The Greek text marks the following words as deleted, so they are not translated here: “and for the good ones it is better, for the bad ones worse.”
-
 **Cebes:** “And indeed, Socrates, even according to that other argument you often make, if it is true—that learning is in fact nothing other than recollection—then surely we must have learned at some earlier time what we now recollect.”
 
-**Socrates (continuing, as reported by Phaedo):** “This, however, is impossible unless our soul existed somewhere before it came to be in this human form—”
+**Cebes (continuing):** “This, however, is impossible unless our soul existed somewhere before it came to be in this human form—”
+
 ## Terminology and style notes
 
 - **ψυχή (*psychē*):** “soul,” including in Cebes’ concern about whether it survives bodily death.
