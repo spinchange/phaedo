@@ -1,8 +1,8 @@
 ### 92a
 
-**Socrates (continuing, as reported by Phaedo):** “—that the soul existed before it was bound into the body?”
+**Socrates (continuing, as reported by Phaedo):** “—before it was bound into the body?”
 
-**Cebes:** “I was wonderfully persuaded by him then, and I still hold to that view as firmly as to any argument.”
+**Cebes:** “I was wonderfully persuaded by it then, and I stand by it now as by no other argument.”
 
 **Simmias:** “I feel the same way, and I would be very surprised if I ever came to think otherwise about it.”
 
@@ -16,21 +16,21 @@
 
 ### 92c
 
-**Socrates (continuing):** “How, then, can this account agree with the other?”
+**Socrates (continuing):** “How, then, will this account sing in tune with that one?”
 
-**Simmias:** “It cannot,” he said.
+**Simmias:** “In no way,” he said.
 
-**Socrates:** “And yet, if any account ought to agree with another, it is surely the account of harmony.”
+**Socrates:** “And yet, if any account ought to be in tune, it is surely the account of harmony.”
 
 **Simmias:** “It ought to.”
 
-**Socrates:** “This one does not agree with it. So decide which account you choose: that learning is recollection, or that the soul is a harmony.”
+**Socrates:** “But yours is not in tune. So decide which account you choose: that learning is recollection, or that the soul is a harmony.”
 
 **Simmias:** “I choose the former by far, Socrates. This latter account came to me without proof, through a certain plausibility and elegance, which is why most people accept it. I know that arguments which establish their proofs through plausibility are impostors, and, unless one is on one’s guard, they deceive very thoroughly—in geometry and in all other subjects.”
 
 ### 92d
 
-**Simmias (continuing):** “But the account of recollection and learning was stated on the basis of a hypothesis worth accepting. For we said that our soul existed even before it arrived in a body, just as its being has the name ‘what is.’”
+**Simmias (continuing):** “But the account of recollection and learning was stated on the basis of a hypothesis worth accepting. For it was said, I think, that our soul exists even before it comes into a body just as surely as the reality that bears the name ‘what it is’ belongs to it.”
 
 ### 92e
 
@@ -50,7 +50,7 @@
 
 **Simmias:** “I agree.”
 
-**Socrates:** “Then a harmony is far from being able to move, make a sound, or otherwise oppose its own parts.”
+**Socrates:** “Then a harmony is far from being able to move or sound in a way contrary to its own parts, or to oppose them in any other way.”
 
 **Simmias:** “Far indeed.”
 
@@ -130,17 +130,17 @@
 
 **Simmias:** “I do not.”
 
-**Socrates:** “Does it yield to the body's affections, or oppose them? I mean, for instance, when heat and thirst are present, it pulls in the opposite direction and does not drink; when hunger is present, it does not eat. We see the soul opposing the body's conditions in countless other ways too, don’t we?”
+**Socrates:** “Does it yield to the body’s affections, or oppose them? I mean, for instance, when heat and thirst are present, it pulls in the opposite direction and does not drink; when hunger is present, it does not eat. We see the soul opposing the body’s conditions in countless other ways too, don’t we?”
 
 ### 94c
 
 **Simmias:** “Very much so.”
 
-**Socrates:** “And earlier we agreed that a harmony, if it is a harmony, can never sing in opposition to the things that are stretched or slackened or plucked, or that undergo any other condition from which it happens to be composed. It follows those things and never leads them. Is that what we agreed?”
+**Socrates:** “And again, we agreed earlier that the soul, if it is a harmony, could never sing a tune opposed to the tightening, slackening, plucking, or whatever else is done to the things it is composed of. It would follow them and never lead them. Is that what we agreed?”
 
 **Simmias:** “We did. How could we not?”
 
-**Socrates:** “What, then? Now doesn’t the soul appear to do the complete opposite: to rule all those things from which it is said to be composed, and to oppose them in almost every way throughout life, governing them; sometimes chastising them harshly and with pain, as in exercise and medicine, and sometimes more gently; sometimes threatening, sometimes admonishing, as though it were something different, speaking with desires, anger, and fears? Homer has portrayed something of this in the *Odyssey*, where he makes Odysseus say—”
+**Socrates:** “What, then? Now doesn’t the soul appear to do the complete opposite: to rule all those things from which it is said to be composed, and to oppose them in almost every way throughout life, governing them; sometimes chastising them harshly and with pain, as in exercise and medicine, and sometimes more gently; sometimes threatening, sometimes admonishing, as though it were something different, speaking with desires, anger, and fears? Homer has portrayed something of this in the *Odyssey*, where he says of Odysseus—”
 
 ### 94d
 
@@ -150,9 +150,9 @@
 
 **Socrates (continuing):** “‘Bear up, my heart; you have endured worse than this before.’”
 
-**Socrates:** “Do you think Homer wrote that with the idea that the soul itself is a harmony, and the sort of thing to be led by the body's affections, rather than something that leads and governs them, and is something far more divine than any harmony?”
+**Socrates:** “Do you think Homer wrote that with the idea that the soul is a harmony, the sort of thing to be led by the body’s affections? Or did he not rather think of it as something fit to lead and master them, something far more divine than a harmony?”
 
-**Simmias:** “By Zeus, Socrates, I think so.”
+**Simmias:** “By Zeus, Socrates, that is what I think.”
 
 ### 95a
 
@@ -164,9 +164,9 @@
 
 ### 95b
 
-**Cebes:** “I think you will find a way. At any rate, you made the argument against harmony wonderfully, beyond what I expected. When Simmias was speaking about his difficulty, I was amazed whether anyone could make use of his argument. So I found it quite surprising when it did not withstand the first approach of your argument. I would not be surprised if Cadmus’ argument met the same fate.”
+**Cebes:** “I think you will find a way. At any rate, you made the argument against harmony wonderfully, beyond what I expected. When Simmias was speaking about his difficulty, I very much wondered whether anyone would be able to deal with his argument. So I found it quite surprising when it did not withstand the first approach of your argument. I would not be surprised if Cadmus’ argument met the same fate.”
 
-**Socrates:** “My good man, don’t boast, lest some ill will turn the argument we are about to make against us. The god will take care of that. But let us come close, as Homer would have us, and test what you say. The heart of what you seek is this: you demand proof that our soul is indestructible and immortal, if a philosopher who is about to die is to be confident and believe that after death he will fare especially well there, rather than ending his life after living some other kind of life.”
+**Socrates:** “My good man, don’t boast, in case some evil eye overturns the argument that is coming. The god will take care of that. But let us come close, as Homer would have us, and test what you say. The heart of what you seek is this: you demand proof that our soul is imperishable and immortal, if a philosopher who is about to die, and is confident, and believes that after death he will fare far better there than if he had lived a different kind of life before he died, is not to be confident with a senseless and foolish confidence.”
 
 ### 95c
 
@@ -182,7 +182,7 @@
 
 **Cebes:** “For now, I have nothing to remove or add. What you say is what I mean.”
 
-**Socrates:** “Then, Cebes, you are asking a substantial question. For we must investigate the cause of generation and destruction as a whole.”
+**Phaedo:** Socrates paused for a long time, considering something by himself. Then he said, “It is no small thing you are asking for, Cebes. For we must investigate the cause of generation and destruction as a whole.”
 
 ### 96a
 
@@ -190,7 +190,7 @@
 
 **Cebes:** “I would like that.”
 
-**Socrates:** “Then listen, as if I were going to tell a story. When I was young, Cebes, I had an astonishing desire for the wisdom they call the study of nature. I thought it splendid to know the causes of each thing: why each comes to be, why it perishes, and why it exists. I was constantly turning the questions over in my mind, beginning with matters like these: when hot and cold undergo a kind of putrefaction, as some people say, do living creatures then grow together?”
+**Socrates:** “Listen, then, and I will tell you. When I was young, Cebes, I had an astonishing desire for the wisdom they call the study of nature. I thought it splendid to know the causes of each thing: why each comes to be, why it perishes, and why it exists. I was constantly turning the questions over in my mind, beginning with matters like these: when hot and cold undergo a kind of putrefaction, as some people say, do living creatures then grow together?”
 
 ### 96b
 
@@ -198,11 +198,11 @@
 
 ### 96c
 
-**Socrates (continuing):** “In the end I came to think that I was wholly unsuited to this kind of inquiry. Let me give you a clear proof of it: the things I had once known clearly—even things I and others thought I knew well—I became so completely confused about through this inquiry that I unlearned what I had previously thought I knew, including many other things and why a human being grows. I used to think it obvious to everyone that this happens because of eating and drinking.”
+**Socrates (continuing):** “In the end I came to think that I was wholly unsuited to this kind of inquiry. Let me give you a clear proof of it: as to the things I had once known clearly—at least as I and others thought—I was so thoroughly blinded by this inquiry that I unlearned even what I had previously thought I knew, including many other things and why a human being grows. I used to think it obvious to everyone that this happens because of eating and drinking.”
 
 ### 96d
 
-**Socrates (continuing):** “When flesh is added to flesh from food, and bone to bone, and, in the same way, what belongs to each of the other parts is added to them, then the small volume that was there later becomes large, and in this way a small person becomes large. That is what I thought then. Don’t you think so?”
+**Socrates (continuing):** “When flesh is added to flesh from food, and bone to bone, and, in the same way, what belongs to each of the other parts is added to them, then the small volume that was there later becomes large, and in this way a small person becomes large. That is what I thought then. Reasonably enough, don’t you think?”
 
 **Cebes:** “I do.”
 
@@ -220,7 +220,7 @@
 
 ### 97b
 
-**Socrates (continuing):** “Nor can I any longer be persuaded that, when one is divided, division is the cause of two coming to be. This is the opposite cause of two coming to be from the one: then they were brought near and one was added to the other; now one is taken away and separated from the other. Nor can I persuade myself that I know how one comes to be, or in a word how anything comes to be, perishes, or exists, by this method of inquiry. I mix things up at random in some other way, but I have nothing to do with this method.”
+**Socrates (continuing):** “Nor can I any longer be persuaded that, when one is divided, division is the cause of two coming to be. This is the opposite cause of two coming to be from the one: then they were brought near and one was added to the other; now one is taken away and separated from the other. Nor can I persuade myself that I know why a one comes to be, or, in a word, why anything comes to be, perishes, or exists, by this method of inquiry. I mix things up at random in some other way, but I have nothing to do with this method.”
 
 **Socrates (continuing):** “But once I heard someone reading from a book, as he said, by Anaxagoras—”
 
@@ -230,7 +230,7 @@
 
 ### 97d
 
-**Socrates (continuing):** “So if anyone wanted to find the cause of how each thing comes to be, perishes, or exists, he would have to find what is best for that thing: either for it to be or to undergo or do anything else. A human being should consider nothing else, either about himself or anything else, except what is best and what is better. And the same person must know what is worse, since the same knowledge concerns both.”
+**Socrates (continuing):** “So if anyone wanted to find the cause of how each thing comes to be, perishes, or exists, he would have to find what is best for that thing: either for it to be or to undergo or do anything else. A human being should consider nothing else, either about himself or anything else, except what is best and most excellent. And the same person must know what is worse, since the same knowledge concerns both.”
 
 ### 97e
 
@@ -244,7 +244,7 @@
 
 **Socrates (continuing):** “For since he said they were ordered by Mind, I never thought he would introduce another cause for them than that it was best for them to be as they are. I thought that in assigning the cause to each and to all in common, he would explain both what is best for each and the good shared by all. I would not have sold my hopes for a great deal. I took up his books with the greatest eagerness and read them as quickly as I could, so that I might know as quickly as possible what is better and what is worse.”
 
-**Socrates (continuing):** “But, my friend, I was swept away from that wonderful hope when, as I went forward in my reading, I saw that the man made no use of Mind at all and assigned no causes to the ordering of things, but instead blamed air, aether, water, and many other strange things—”
+**Socrates (continuing):** “But, my friend, I was swept away from that wonderful hope when, as I went forward in my reading, I saw that the man made no use of Mind at all and assigned no causes to the ordering of things, but instead gave as causes airs and aethers and waters and many other strange things—”
 
 ### 98c
 
@@ -252,7 +252,7 @@
 
 ### 98d
 
-**Socrates (continuing):** “So, as the bones hang in their joints, the sinews loosen or tighten and make it possible for me to bend my limbs. That is why I sit here, bent over. And he might give other such causes for my talking with you, blaming voices, air, hearing, and countless other things, while neglecting to state the causes that are truly causes: that, since the Athenians thought it better to condemn me, I too have thought it better and more just to remain here and undergo the penalty they ordered. For, by the Dog, I think these bones and sinews of mine would long ago have been—”
+**Socrates (continuing):** “So, as the bones hang in their joints, the sinews loosen or tighten and make it possible for me to bend my limbs. That is why I sit here, bent over. And he might give other such causes for my talking with you, giving voices and air and hearing and countless other things as the causes, while neglecting to state the causes that are truly causes: that, since the Athenians thought it better to condemn me, I too have thought it better and more just to remain here and undergo the penalty they ordered. For, by the Dog, I think these bones and sinews of mine would long ago have been—”
 
 ### 98e
 
@@ -264,7 +264,7 @@
 
 ### 99b
 
-**Socrates (continuing):** “For it is to fail to distinguish that one thing is the cause in truth, and another the thing without which the cause could never be a cause. Most people, it seems to me, grope around in the dark, giving it an alien name and calling it a cause. That is why one person puts a whirl around the earth and makes the earth stay in place under the sky; another props it up on air as though on a broad kneading-trough.”
+**Socrates (continuing):** “For it is to fail to distinguish that one thing is the cause in truth, and another the thing without which the cause could never be a cause. Most people, it seems to me, grope around in the dark, giving it an alien name and calling it a cause. That is why one person puts a whirl around the earth and has it kept in place by the heavens, while another sets the air under it as a base, as though it were a flat kneading-trough.”
 
 ### 99c
 

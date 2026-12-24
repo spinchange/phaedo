@@ -20,7 +20,7 @@
 
 ### 85e
 
-**Socrates:** “Perhaps, my friend, it seems true to you,” he said, “but tell me in what way it is not adequate.”
+**Socrates:** “Perhaps, my friend, your impression is right,” he said, “but tell me in what way it is not adequate.”
 
 ### 86a
 
@@ -28,7 +28,7 @@
 
 ### 86b
 
-**Simmias (continuing):** “—before what is mortal. Rather, that person would say the harmony itself must still exist somewhere, and the wood and strings would rot before anything happened to it. Indeed, Socrates, I think you yourself have considered that this is more or less how we take the soul to be: as the tension of our body, held together by hot and cold, dry and wet, and other such things; our soul is a kind of blending and harmony of these elements when they are well and proportionately blended with one another.”
+**Simmias (continuing):** “—before what is mortal. Rather, that person would say the harmony itself must still exist somewhere, and the wood and strings would rot before anything happened to it. Indeed, Socrates, I think you yourself have considered that this is very much the kind of thing we take the soul to be: our body being, as it were, strung and held together by hot and cold, dry and wet, and other such things, our soul is a blend and harmony of these very things when they are well and proportionately blended with one another.”
 
 ### 86c
 
@@ -38,11 +38,11 @@
 
 **Simmias (continuing):** “—until they are burned or rot away. So consider what we shall say to this argument, if someone insists that the soul, being a blending of the elements in the body, is the first to perish in what is called death.”
 
-**Phaedo:** Socrates looked keenly at us, as he often did, and smiled. “Simmias certainly has a fair point,” he said. “So if any of you is better supplied than I am, why has he not answered? He seems to have got a good grip on the argument. Still, I think we should hear first what Cebes here objects to, so that we have time to consider what we shall say. Then, after listening, we can either agree with them, if they seem to have a point, or else defend the argument.”
+**Phaedo:** Socrates looked keenly at us, as he often did, and smiled. “Simmias certainly has a fair point,” he said. “So if any of you is better supplied than I am, why has he not answered? He seems to have got a good grip on the argument. Still, I think we should hear first what Cebes here objects to, so that we have time to consider what we shall say. Then, after listening, we can either agree with them, if they seem to be in tune, or else defend the argument.”
 
 ### 86e
 
-**Socrates:** “Come now,” he said, “Cebes, tell us what it was that is troubling you and making you doubt.”
+**Socrates:** “Come now,” he said, “Cebes, tell us what it was that was troubling you in your turn.”
 
 ### 87a
 
@@ -54,7 +54,7 @@
 
 ### 87c
 
-**Cebes (continuing):** “What is being said seems to me like someone making this argument about an old weaver who has died: ‘The man has not perished; he is still somewhere safe.’ As proof, he might produce the cloak the man wore and wove himself, still intact and not perished. If someone doubted him, he might ask whether the human race or a cloak in use and being worn lasts longer. When the other answered that the human race lasts far longer, he might think he had proved that the man was certainly safe, since what lasts for less time had not perished.”
+**Cebes (continuing):** “What is being said seems to me like someone making this argument about an old weaver who has died: ‘The man has not perished; he is still somewhere safe.’ As proof, he might produce the cloak the man wore and wove himself, still intact and not perished. If someone doubted him, he might ask which is the longer-lasting kind of thing, a human being or a cloak that is in use and being worn. When the other answered that a human being lasts far longer, he might think he had proved that the man was certainly safe, since what lasts for less time had not perished.”
 
 ### 87d
 
@@ -66,7 +66,7 @@
 
 ### 88a
 
-**Cebes (continuing):** “—it would necessarily be the case that, whenever the soul perished, it would have its last weaving on, and perish before only that. But once the soul had perished, the body would then reveal the nature of its weakness and quickly rot away and disappear. So we are not yet justified in trusting this argument and confidently believing that our soul still exists somewhere after we die.”
+**Cebes (continuing):** “—yet even so it would have to be that, whenever the soul perished, it would have its last weaving on, and perish before only that. But once the soul had perished, the body would then reveal the nature of its weakness and quickly rot away and disappear. So we are not yet justified in trusting this argument and confidently believing that our soul still exists somewhere after we die.”
 
 ### 88b
 
@@ -102,11 +102,9 @@
 
 “‘Not if you take my advice.’
 
-“‘Why not?’
+“‘What then?’
 
-“‘Today, I will cut mine, and you will cut yours too, if our argument reaches its end and we cannot bring it back to life.’
-
-“‘If I were you and the argument escaped me, I would make an oath like the Argives: not to grow my hair again before I had won a rematch against Simmias’ and Cebes’ argument.’
+“‘Today, I will cut mine, and you will cut yours too, if our argument reaches its end and we cannot bring it back to life. And if I were you and the argument escaped me, I would swear an oath like the Argives: not to grow my hair again before I had won a rematch against Simmias’ and Cebes’ argument.’
 
 “‘But,’ I said, ‘not even Heracles, they say, can fight two at once.’”
 
@@ -162,15 +160,13 @@
 
 “‘By Zeus,’ I said, ‘it certainly would be pitiful.’
 
-“‘First, then,’ he said, ‘let us take care of this, and not let it enter our souls that there may be nothing sound in arguments—’”
+“‘First, then,’ he said, ‘let us be on our guard against this, and not let it enter our souls that there may be nothing sound in arguments—’”
 
 ### 90e
 
 **Socrates (continuing):** “‘—but much rather that we ourselves are not yet sound, and that we must be courageous and eager to become sound: you and the others for the sake of your whole life to come, and I for the sake of death itself. For at this moment, I am in danger of approaching this very matter not philosophically, but like those who are utterly uneducated, in a spirit of winning at all costs.’”
 
 ### 91a
-
-**Phaedo:** We agreed that this was so.
 
 **Socrates (continuing):** “For those people, when they dispute about something, do not care how things stand about the subject they are discussing. They care only that what they themselves have laid down should seem so to those present. I think that at this moment I will differ from them only in this: I will not be eager to make what I say seem true to those present, except as a secondary matter, but rather to make it seem as true as possible to myself—”
 
@@ -198,7 +194,7 @@
 
 **Simmias and Cebes:** “Some, but not others.”
 
-**Socrates (continuing):** “Then what do you say about that argument in which you were convinced—”
+**Socrates (continuing):** “Then what do you say about that argument in which we said that learning is recollection, and that, this being so, our soul must have existed somewhere else earlier—”
 
 ## Queries
 

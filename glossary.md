@@ -28,5 +28,7 @@ Working choices from the style sample and batches 1–10. Context-sensitive alte
 | νοῦς (*nous*) | Mind | Capitalize when naming Anaxagoras’ ordering Mind at 97a–98c. |
 | αἰτία (*aitia*) | cause | Keep distinct from material conditions or enabling conditions, especially in the second sailing argument. |
 | ἀθάνατος / ἀνώλεθρος (*athanatos / anōlethros*) | deathless / imperishable | Keep the two terms distinct in the final proof; the soul is shown to be both. |
-| δαίμων (*daimōn*) | guide / spirit | Use “guide” for the escort leading each soul; “spirit” remains possible when the supernatural character is foregrounded. |
-| ἡμιόλιος (*hēmiolios*) | one-and-a-half multiple | Mathematical term for a sesquialteral quantity or 3:2 relation; retain a readable expression in context. |
+| δαίμων (*daimōn*) | spirit | “Guide” is kept for ἡγεμών (107d–108c, 113d). |
+| ἡμιόλιος (*hēmiolios*) | one-and-a-half | 3:2 relation; occurs only at 105b. |
+| μέγας / μέγεθος (*megas / megethos*) | great / greatness | Use throughout 100e–102e, with “exceed” for ὑπερέχειν, so that the greatness in Simmias stays recognizable. |
+| κάθαρσις / καθαρμός (*katharsis / katharmos*) | purification / purifying rite | Keep apart at 69b–c. |

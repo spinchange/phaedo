@@ -14,7 +14,7 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “If that does not convince you, Simmias,” Socrates said, “consider whether you might agree if you look at it this way. Are you doubtful about how what is called learning is recollection?”
 
-“I am not doubtful, Socrates,” said Simmias, “but I want to experience just what the argument is about: to recollect. From nearly everything Cebes tried to say, I already remember and am convinced. All the same, I would be glad to hear now how you set out to make the case.”
+“I am not doubtful,” said Simmias, “but I want to experience just what the argument is about: to recollect. And from what Cebes set out to say I can already just about remember, and I am convinced. All the same, I would be glad to hear now how you set out to make the case.”
 
 ### 73c
 
@@ -64,19 +64,19 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 ### 74b
 
-**Simmias:** “We certainly say it is something, by Zeus—something remarkable.”
+**Simmias:** “We certainly do say so, by Zeus—most emphatically.”
 
 **Socrates:** “And do we know what it is?”
 
 **Simmias:** “We certainly do,” he said.
 
-**Socrates:** “Where did we get the knowledge of it? Was it not from the things we were just mentioning? When we saw pieces of wood, stones, or other equal things, did we form the thought of that Equal, which is different from them? Or does it not seem different to you? Consider it this way too. Do not equal stones and pieces of wood sometimes appear equal to one person and not equal to another?”
+**Socrates:** “Where did we get the knowledge of it? Was it not from the things we were just mentioning? When we saw pieces of wood, stones, or other equal things, did we form the thought of that Equal, which is different from them? Or does it not seem different to you? Consider it this way too. Do not equal stones and pieces of wood sometimes, while remaining the same, appear equal to one and not equal to another?”
 
 **Simmias:** “Certainly.”
 
 ### 74c
 
-**Socrates:** “And what of the Equal itself? Has it ever appeared to you unequal, or has Equality appeared to be Inequality?”
+**Socrates:** “And the equals themselves—have they ever appeared to you unequal, or Equality to be Inequality?”
 
 **Simmias:** “Never, Socrates.”
 
@@ -106,7 +106,7 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 ### 74e
 
-**Socrates (continuing):** “—but falls short and cannot be like it; it is inferior,’ the person having this thought must already have known the thing to which he says it is like, but less perfectly.”
+**Socrates (continuing):** “—but falls short and cannot be like it; it is inferior,’ the person having this thought must already have known the thing that he says it resembles but falls short of.”
 
 “Necessarily.”
 
@@ -120,9 +120,9 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “That is so.”
 
-“And we also agree that we could not have thought of it, nor could we have been able to think of it, from any other source than seeing, touching, or some other sense. I mean all the senses together.”
+“And we also agree that we did not come to think of it, and that it is not possible to think of it, from anything other than seeing, touching, or some other sense. I count all of these as the same.”
 
-“They all have the same effect, Socrates, as far as the argument is concerned.”
+“They are the same, Socrates, as far as what the argument aims to show.”
 
 ### 75b
 
@@ -154,7 +154,7 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 ### 75d
 
-**Socrates (continuing):** “And if, each time, we acquired this knowledge without forgetting it, we would be born always knowing and would know throughout our lives. For knowing means this: to have acquired knowledge of something and not to have lost it. Or do we not call forgetting the loss of knowledge, Simmias?”
+**Socrates (continuing):** “And if, having acquired it, we did not on each occasion forget it, we would be born always knowing and would know throughout our lives. For knowing means this: to have acquired knowledge of something and not to have lost it. Or do we not call forgetting the loss of knowledge, Simmias?”
 
 ### 75e
 
@@ -220,11 +220,11 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 **Socrates (continuing):** “—discovering that they existed beforehand and were ours, and comparing the things we receive through the senses with them, then just as these things exist, so too our soul must exist before we are born. But if those things do not exist, would this argument have been made for nothing? Is it not equally necessary that these things exist and that our souls existed before we were born—and that if they do not, neither do our souls?”
 
-**Simmias:** “Socrates, it seems to me that the necessity is remarkably strong, and the argument reaches a fine conclusion—”
+**Simmias:** “It seems to me overwhelmingly clear, Socrates, that the necessity is the same, and the argument takes refuge in a fine place—”
 
 ### 77a
 
-**Simmias (continuing):** “—that our soul existed before we were born in the same way as the reality you are now describing. Nothing seems clearer to me than that all such things exist as fully as possible: the Beautiful, the Good, and everything else you mentioned just now. And I think the proof is sufficient.”
+**Simmias (continuing):** “—namely, that our soul’s existence before we were born stands on the same footing as the reality you are now describing. Nothing seems clearer to me than that all such things exist as fully as possible: the Beautiful, the Good, and everything else you mentioned just now. And I think the proof is sufficient.”
 
 **Socrates:** “And what does Cebes think? We must convince Cebes too.”
 
@@ -232,7 +232,7 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 ### 77b
 
-**Simmias (continuing):** “—but, Socrates, I do not think even he has been shown that it will still exist after we die. The concern Cebes raised just now remains: the common fear that when a person dies, the soul is scattered and that this is the end of its existence. What prevents it from coming to be, being formed from somewhere else, and existing before it reaches a human body, only then to end and perish itself when it has reached the body and leaves it?”
+**Simmias (continuing):** “—but whether it will still exist after we die, Socrates, does not seem even to me to have been proved. The concern Cebes raised just now remains: the common fear that when a person dies, the soul is scattered and that this is the end of its existence. What prevents it from coming to be, being formed from somewhere else, and existing before it reaches a human body, only then to end and perish itself when it has reached the body and leaves it?”
 
 ### 77c
 

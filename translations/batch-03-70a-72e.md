@@ -4,7 +4,7 @@
 
 ### 70b
 
-**Cebes (continuing):** “—but perhaps this needs no small measure of reassurance and confidence: that the soul exists after a person has died, and has some power and understanding.”
+**Cebes (continuing):** “—but perhaps this needs no small amount of reassurance and proof: that the soul exists after a person has died, and has some power and understanding.”
 
 **Socrates:** “What you say is true, Cebes. So what should we do? Shall we discuss these very questions, and whether it is likely things are so or not?”
 
@@ -76,11 +76,11 @@
 
 **Cebes:** “Of course.”
 
-**Socrates:** “I’ll tell you about one pair of the two I just mentioned, and about its processes. You tell me about the other. I mean sleeping and waking: waking comes to be from sleeping—”
+**Socrates:** “I’ll tell you about one pair of the two I just mentioned, and about its processes. You tell me about the other. I mean being asleep and being awake: being awake comes to be from being asleep—”
 
 ### 71d
 
-**Socrates (continuing):** “—and from being awake, falling asleep; and their processes of coming-to-be are, for one, falling asleep, and for the other, waking up. Is that clear enough?”
+**Socrates (continuing):** “—and being asleep from being awake; and the two processes between them are falling asleep and waking up. Is that clear enough?”
 
 **Cebes:** “Quite clear.”
 
@@ -122,15 +122,15 @@
 
 **Cebes:** “Coming back to life.”
 
-**Socrates:** “Well then, if coming back to life exists, from the dead—”
+**Socrates:** “Well then, if coming back to life exists, a process from the dead—”
 
 ### 72a
 
-**Socrates (continuing):** “—this would be the process by which the living come to be: coming back to life?”
+**Socrates (continuing):** “—to the living would be just this: coming back to life?”
 
 **Cebes:** “Certainly.”
 
-**Socrates:** “So we agree in this respect too: the living have come to be from the dead no less than the dead from the living. And if that is so, it seemed to provide sufficient proof that the souls of those who have died must exist somewhere, from which they come back to life.”
+**Socrates:** “So we agree in this respect too: the living have come to be from the dead no less than the dead from the living. And if that is so, it seemed to provide sufficient proof that the souls of those who have died must exist somewhere, from which they are born again.”
 
 **Cebes:** “That seems necessary, Socrates, on the basis of what we have agreed.”
 

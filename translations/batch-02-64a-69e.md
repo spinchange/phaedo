@@ -6,9 +6,9 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 64b
 
-**Simmias (continuing):** “You’ve made me laugh, though I wasn’t much in a laughing mood just now. I think most people who heard you would say that was very well put against philosophers—and our people here would especially agree—that philosophers really are as good as dead, and they know perfectly well that they deserve it.”
+**Simmias (continuing):** “you’ve made me laugh, though I wasn’t much in a laughing mood just now. I think most people who heard you would say that was very well put against philosophers—and the people back home in our country would agree most heartily—that philosophers really are ripe for death, and that they, for their part, are well aware that philosophers deserve it.”
 
-**Socrates:** “And they would be telling the truth, Simmias, except that they don’t know this about themselves. They don’t know in what way true philosophers are practicing death, in what way they deserve death, or what kind of death it is.”
+**Socrates:** “And they would be telling the truth, Simmias, except for the part about being well aware. For they are not aware in what sense true philosophers are ripe for death, in what sense they deserve death, or what kind of death it is.”
 
 ### 64c
 
@@ -50,7 +50,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “It seems so.”
 
-**Socrates:** “And most people think, Simmias, that a person who takes no pleasure in such things and has no share in them is hardly worth living; that anyone who cares nothing for the pleasures that come through the body is close to being dead.”
+**Socrates:** “And most people think, Simmias, that for a person who finds nothing of that kind pleasant and takes no part in it, life is not worth living; that anyone who cares nothing for the pleasures that come through the body is close to being dead.”
 
 **Simmias:** “That is certainly true.”
 
@@ -58,7 +58,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 65b
 
-**Socrates (continuing):** “—as a partner in the search? I mean something like this: do sight and hearing give human beings any truth? Or is it as the poets keep telling us, that we neither hear nor see anything accurately? And if these bodily senses are neither accurate nor clear, the others can hardly be so, since they are all, I suppose, inferior to these. Don’t you think so?”
+**Socrates (continuing):** “—takes it along as a partner? I mean something like this: do sight and hearing give human beings any truth? Or is it as the poets keep telling us, that we neither hear nor see anything accurately? And if these bodily senses are neither accurate nor clear, the others can hardly be so, since they are all, I suppose, inferior to these. Don’t you think so?”
 
 **Simmias:** “Entirely.”
 
@@ -114,7 +114,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 66b
 
-**Socrates:** “Then from all this, a thought of this kind must arise in genuine philosophers, and lead them to say to one another something like this: ‘It seems there is a sort of path that can guide us in our reasoning: as long as we have the body and our soul is mixed up with such an evil, we will never adequately attain what we desire. And what we desire, we say, is the truth. The body causes us countless distractions because it must be fed.’”
+**Socrates:** “Then from all this, a thought of this kind must arise in genuine philosophers, and lead them to say to one another something like this: ‘It looks as though a kind of path is leading us out to this: as long as we have the body and our soul is mixed up with such an evil, we will never adequately attain what we desire. And what we desire, we say, is the truth. The body causes us countless distractions because it must be fed.’”
 
 ### 66c
 
@@ -122,7 +122,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 66d
 
-**Socrates (continuing):** “‘—we are forced to acquire because of the body, serving its needs. And so, for all these reasons, we have no time for philosophy. Worst of all, even if we get some free time from it and turn to examine something, in the course of our investigations it barges in everywhere, causing turmoil and confusion and overwhelming us, so that we cannot see the truth because of it. In fact, we have been shown that if we are ever to know anything purely—’”
+**Socrates (continuing):** “‘—we are forced to acquire because of the body, enslaved as we are to its care. And so, for all these reasons, we have no time for philosophy. Worst of all, even if we get some free time from it and turn to examine something, in the course of our investigations it barges in everywhere, causing turmoil and confusion and overwhelming us, so that we cannot see the truth because of it. In fact, we have been shown that if we are ever to know anything purely—’”
 
 ### 66e
 
@@ -134,7 +134,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 67b
 
-**Socrates (continuing):** “‘—everything that is pure. This perhaps is the truth: the impure is not permitted to touch the pure.’”
+**Socrates (continuing):** “‘—everything that is unmixed; and that, perhaps, is the truth. For it may well be that the impure is not permitted to lay hold of the pure.’”
 
 **Socrates (continuing):** “I think, Simmias, that all genuine lovers of learning must say and believe these things to one another. Don’t you think so?”
 
@@ -142,7 +142,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 67c
 
-**Socrates:** “Then, my friend, if this is true, there is good reason to hope that when I arrive where I am going, I will there, more than anywhere else, attain what we have devoted so much effort to in our past life. So this journey—”
+**Socrates:** “Then, my friend, if this is true, there is good reason to hope that when I arrive where I am going, I will there, if anywhere, adequately attain what we have devoted so much effort to in our past life. So this journey—”
 
 **Socrates (continuing):** “—now imposed on me is undertaken with good hope. The same goes for any other man who believes his mind has been prepared and, as it were, purified.”
 
@@ -160,7 +160,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “Exactly,” he said.
 
-**Socrates:** “And those who practice philosophy rightly are always, and they alone, most eager to release the soul; that is the very practice of philosophers, the soul’s release and separation from the body. Isn’t that so?”
+**Socrates:** “And those who practice philosophy rightly are, as we say, always, and they alone, most eager to release the soul; that is the very practice of philosophers, the soul’s release and separation from the body. Isn’t that so?”
 
 **Simmias:** “It seems so.”
 
@@ -168,7 +168,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 67e
 
-**Socrates:** “—who prepares himself throughout life to be as close as possible to being dead, and then to be distressed when death comes to him?”
+**Socrates:** “—to train himself throughout his life to live as close as he can to being dead, and then to be distressed when death comes to him?”
 
 **Simmias:** “Ridiculous indeed. How could it be otherwise?”
 
@@ -176,11 +176,11 @@ Simmias laughed. “By Zeus, Socrates—”
 
 ### 68a
 
-**Socrates (continuing):** “—gladly go there, where, on arrival, they hope to gain what they have loved all their lives—and what they loved was wisdom—and be rid of what they were at odds with? Many people, when the boys they loved, their wives, or their sons had died, had willingly wanted to go to Hades, led by the hope of seeing and being with those they longed for. Should someone who truly loves wisdom, and has firmly grasped this same hope, be distressed as he dies and unwilling to go there, when he expects to meet wisdom nowhere else in a worthy way but—”
+**Socrates (continuing):** “—gladly go there, where, on arrival, they hope to gain what they have loved all their lives—and what they loved was wisdom—and be rid of the company of what they were at odds with? When human loves—boys, wives, sons—have died, many people have willingly wanted to go to Hades, led by the hope of seeing and being with those they longed for. Will someone who truly loves wisdom, then, and has firmly grasped this same hope, be distressed as he dies and unwilling to go there, when he expects to meet wisdom nowhere else in a worthy way but—”
 
 ### 68b
 
-**Socrates (continuing):** “—in Hades? We should think so, my friend, if he is truly a philosopher. For he will be firmly convinced that nowhere else can he meet wisdom in its purity but there. If this is so, wouldn’t it be deeply irrational for such a man to fear death?”
+**Socrates (continuing):** “—in Hades? We must suppose he will go gladly, my friend, if he is truly a philosopher. For he will be firmly convinced that nowhere else can he meet wisdom in its purity but there. If this is so, then, as I was just saying, wouldn’t it be deeply irrational for such a man to fear death?”
 
 Simmias said, “By Zeus, it certainly would.”
 
@@ -196,7 +196,7 @@ Simmias said, “By Zeus, it certainly would.”
 
 **Simmias:** “Certainly.”
 
-**Socrates:** “And also self-control, which most people call self-control: not being carried away by desires, but holding them in check and behaving with discipline. Doesn’t this belong only to those who most disregard the body and live in philosophy?”
+**Socrates:** “And also self-control, which most people call self-control: not being in a flutter over desires, but disregarding them and staying orderly. Doesn’t this belong only to those who most disregard the body and live in philosophy?”
 
 ### 68d
 
@@ -220,11 +220,11 @@ Simmias said, “By Zeus, it certainly would.”
 
 **Simmias:** “Entirely.”
 
-**Socrates:** “And what of those among them who are orderly? Haven’t they fallen into the same condition? Are they self-controlled through a kind of lack of self-control? We say that this is impossible, and yet something like this happens to them in their foolish version of self-control. For they fear being deprived of other pleasures and desire those pleasures, so they abstain from some pleasures because they are mastered by others. They call this lack of self-control—”
+**Socrates:** “And what of those among them who are orderly? Haven’t they fallen into the same condition? Are they self-controlled through a kind of lack of self-control? We say that this is impossible, and yet something like this happens to them in their foolish version of self-control. For they fear being deprived of other pleasures and desire those pleasures, so they abstain from some pleasures because they are mastered by others. And yet what they call lack of self-control is—”
 
 ### 69a
 
-**Socrates (continuing):** “—being ruled by pleasures. Yet while mastered by some pleasures, they master other pleasures. This is like what we just said: in a way, they have become self-controlled through lack of self-control.”
+**Socrates (continuing):** “—being ruled by pleasures. Even so, while mastered by some pleasures, they master other pleasures. This is like what we just said: in a way, they have become self-controlled through lack of self-control.”
 
 **Simmias:** “It seems so.”
 
@@ -232,11 +232,11 @@ Simmias said, “By Zeus, it certainly would.”
 
 ### 69b
 
-**Socrates (continuing):** “And with wisdom, courage, self-control, justice—in short, true virtue—really exists, whether pleasures, fears, and all the other things of that kind are present or absent. But when they are separated from wisdom and traded for one another, such virtue may be only a painted likeness, slavish in truth, with nothing sound or genuine in it. The truth is—”
+**Socrates (continuing):** “And with wisdom, courage, self-control, justice—in short, true virtue—really exists, whether pleasures, fears, and all the other things of that kind are present or absent. But when they are separated from wisdom and traded for one another, such virtue may be only a painted likeness, slavish in truth, with nothing sound or genuine in it, whereas in truth—”
 
 ### 69c
 
-**Socrates (continuing):** “—a kind of purification from all such things: self-control, justice, courage, and wisdom itself may be a kind of purification. Perhaps those who established the rites for us were no fools, but long ago spoke in riddles when they said that whoever arrives in Hades uninitiated and unpurified will lie in the mud, while the purified and initiated person, on arrival, will dwell with the gods. As those concerned with the rites say: ‘Wand-bearers—”
+**Socrates (continuing):** “—self-control and justice and courage may really be a kind of purification from all such things, and wisdom itself a kind of purifying rite. Perhaps those who established the rites for us were no fools, but long ago spoke in riddles when they said that whoever arrives in Hades uninitiated and unpurified will lie in the mud, while the purified and initiated person, on arrival, will dwell with the gods. As those concerned with the rites say: ‘Wand-bearers—”
 
 ### 69d
 
@@ -261,7 +261,7 @@ None.
 - **psychē** is rendered “soul”; **sōma** as “body.” The soul/body separation argument depends on keeping these terms distinct.
 - **phronēsis** is “wisdom” in this passage, especially the wisdom the philosopher seeks in its purity. **Logismos** is “reasoning,” while **logos** is “argument” or “account” where the argument itself is meant.
 - **to on / ousia** are rendered contextually as “what is,” “what exists,” “being,” or “reality”; at 65d–e the reference is to what each thing is in its truest sense.
-- **katharsis / katharmos** are “purification” / “a kind of purification.” The language links philosophical separation from the body with the ritual purification and initiation imagery at 69c.
+- **katharsis / katharmos** are “purification” / “purifying rite.” The virtues are the purified state; wisdom is the rite that brings it about. The language links philosophical separation from the body with the ritual purification and initiation imagery at 69c.
 - **aretē** is “virtue”; **sōphrosynē** is “self-control”; **andreia** is “courage.” The argument distinguishes genuine virtues grounded in wisdom from the apparent virtues produced by exchanging one fear or pleasure for another.
 - **Hades** is retained as the name for the destination of the dead. “Wand-bearers” and “Bacchants” preserve the ritual contrast in the verse at 69c.
 - The speaker labels follow the dramatic frame: Phaedo reports the exchange; reported speech is assigned to Socrates, Simmias, or Cebes as indicated by the Greek. In particular, the speech already underway at 64a is Socrates speaking, not Phaedo.

@@ -8,7 +8,7 @@
 
 ### 57b
 
-**Echecrates (continuing):** —who could give us a clear report of these events. We heard only that he died after drinking poison; no one could tell us anything else.
+**Echecrates (continuing):** —who could give us a clear report of these events. We heard only that he died after drinking poison; the one who told us could say nothing more.
 
 ### 58a
 
@@ -44,15 +44,15 @@
 
 **Echecrates:** And you have other listeners like that, Phaedo. So try to go through everything as carefully as you can.
 
-**Phaedo:** I had a remarkable experience while I was there. I felt no pity, as one might expect to feel when present at the death of a close friend. The man seemed happy to me, Echecrates, both in his character and in his words. He met his end so fearlessly and nobly that I felt he was not going to Hades without divine favor, and that once there he would fare well, as surely as anyone ever has.
+**Phaedo:** I had a remarkable experience while I was there. I felt no pity, as one might expect to feel when present at the death of a close friend. The man seemed happy to me, Echecrates, both in his character and in his words. He met his end so fearlessly and nobly that I felt that not even on his way to Hades was he going without divine favor, and that once there he would fare well, as surely as anyone ever has.
 
 ### 59a
 
-**Phaedo (continuing):** For that reason I felt no great sorrow, as one might reasonably expect at a time of mourning. Nor, on the other hand, did I feel the pleasure we usually feel when engaged in philosophy, as we were then, since our conversation was of that kind. Instead, I was gripped by a very strange feeling, an unusual mixture of pleasure and pain together, as I thought that he would soon die. Much the same was true of all of us there: at one moment we laughed, at another we wept. One of us in particular, Apollodorus—
+**Phaedo (continuing):** For that reason I felt hardly any pity, as one might reasonably expect at a time of mourning. Nor, on the other hand, did I feel the pleasure we usually feel when engaged in philosophy, as we were then, since our conversation was of that kind. Instead, I was gripped by a very strange feeling, an unusual mixture of pleasure and pain together, as I thought that he would soon die. Much the same was true of all of us there: at one moment we laughed, at another we wept. One of us in particular, Apollodorus—
 
 ### 59b
 
-**Phaedo (to Echecrates):** You know the man and his ways.
+**Phaedo (to Echecrates):** —you know the man and his ways.
 
 **Echecrates:** Of course.
 
@@ -60,7 +60,7 @@
 
 **Echecrates:** Who happened to be there, Phaedo?
 
-**Phaedo:** Apollodorus was there, along with the local men Critobulus and his father, Hermogenes, Epigenes, Aeschines, and Antisthenes. Ctesippus of Paeania was there too, and Menexenus, and some others from around here. Plato, I think, was ill.
+**Phaedo:** Of the local men, this Apollodorus was there, and Critobulus and his father, and also Hermogenes, Epigenes, Aeschines, and Antisthenes. Ctesippus of Paeania was there too, and Menexenus, and some others from around here. Plato, I think, was ill.
 
 **Echecrates:** Were any visitors there?
 
@@ -86,7 +86,7 @@
 
 ### 59e
 
-**Phaedo (continuing):** —when we left the prison in the evening, we learned that the ship had arrived from Delos. So we told one another to come to our usual place as early as possible. We arrived, and the doorkeeper—the same man who usually answered the door—came out and told us to wait and not go in until he gave the word. “The Eleven are releasing Socrates,” he said, “and telling him that he is to die today.”
+**Phaedo (continuing):** —when we left the prison in the evening, we learned that the ship had arrived from Delos. So we told one another to come to our usual place as early as possible. We arrived, and the doorkeeper—the same man who usually answered the door—came out and told us to wait and not go in until he gave the word. “The Eleven are taking off Socrates’ chains,” he said, “and telling him that he is to die today.”
 
 ### 60a
 
@@ -106,7 +106,7 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 **Cebes (continuing):** “—your poems, the ones in which you versified Aesop’s fables and composed the prelude to Apollo. Several people have already asked me about them, and very recently Evenus too. He wanted to know what you had in mind when you composed them after you came here, though you had never composed anything before. So if you care that I should have an answer ready for Evenus when he asks me again—and I know he will—tell me what I should say.”
 
-**Socrates:** “Then tell him the truth, Cebes: I did not compose these poems to rival him or his poetry—I knew that would not be easy—but to test what certain dreams meant, and to clear myself in case they had often been commanding me to practice this kind of poetry.
+**Socrates:** “Then tell him the truth, Cebes: I did not compose these poems to rival him or his poetry—I knew that would not be easy—but to test what certain dreams meant, and to clear myself, in case this, after all, was the music they were telling me to make.
 
 ### 60e
 
@@ -114,7 +114,7 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 ### 61a
 
-**Socrates (continuing):** “—and urging me on, as people urge runners. I thought the dream was telling me to do what I was already doing—make music—since philosophy is the greatest music and that was what I practiced. But now, after the trial had taken place and the god’s festival had kept me from dying, it seemed I ought not disobey the dream if it was perhaps repeatedly commanding me to practice this popular kind of music, but should do it. For it would be safer not to leave before I had cleared myself—”
+**Socrates (continuing):** “—and urging me on, as people urge runners. I thought the dream was telling me to do what I was already doing—make music—since philosophy is the greatest music and that was what I practiced. But now, after the trial had taken place and the god’s festival had kept me from dying, it seemed I ought not disobey the dream, in case it was after all this popular kind of music that it was commanding me to make, but should make it. For it would be safer not to leave before I had cleared myself—”
 
 ### 61b
 
@@ -128,7 +128,7 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 **Simmias:** “I think he is.”
 
-**Socrates:** “Then Evenus will be willing, and so will anyone who properly shares in this pursuit. He will not, perhaps, use force on himself, though they say that is not permitted.” As he said this, he let his legs down to the ground and sat up. From then on he continued the conversation in that position.
+**Socrates:** “Then Evenus will be willing, and so will anyone who properly shares in this pursuit. Yet perhaps he will not use force on himself, for they say that is not permitted.” As he said this, he let his legs down to the ground and sat up. From then on he continued the conversation in that position.
 
 ### 61d
 
@@ -144,7 +144,7 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 **Socrates (continuing):** “Perhaps it is especially fitting for someone who is about to travel there to consider and tell stories about what we think that journey will be like. What else could one do in the time until sunset?”
 
-**Cebes:** “Then why do they say, Socrates, that it is not permitted to kill oneself? I have already heard from Philolaus, when he was staying with us, just what you asked me about a moment ago, and from some others too, that one should not do this. But I have never heard anything clear from anyone about the matter.”
+**Cebes:** “Then why do they say, Socrates, that it is not permitted to kill oneself? To answer what you asked a moment ago, I did hear Philolaus say, when he was living among us, and others before now as well, that one should not do this. But I have never heard anything clear from anyone about the matter.”
 
 ### 62a
 
@@ -170,7 +170,7 @@ Cebes gave a quiet laugh and said in his own dialect, “Zeus knows!”
 
 ### 62d
 
-**Cebes (continuing):** “For it makes no sense that the wisest people should not resent leaving this service, where the gods—the best possible overseers—supervise them. Surely they do not think they will take better care of themselves once they are free. A foolish person might think that these things should be fled—”
+**Cebes (continuing):** “For it makes no sense that the wisest people should not resent leaving this service, where the gods—the best possible overseers—supervise them. Surely they do not think they will take better care of themselves once they are free. A foolish person might perhaps think this: that he should run away—”
 
 ### 62e
 
@@ -196,13 +196,13 @@ Cebes gave a quiet laugh and said in his own dialect, “Zeus knows!”
 
 ### 63d
 
-**Simmias:** “What then, Socrates? Are you going away with this thought in mind, or will you share it with us?”
+**Simmias:** “What then, Socrates? Do you mean to go away keeping this thought to yourself, or will you share it with us?”
 
 **Simmias (continuing):** “I think this is a good we can share, and at the same time it will serve as your defense if you persuade us of what you say.”
 
 **Socrates:** “I will try. But first let us see what it is that Crito here seems to have wanted to say for some time.”
 
-**Crito:** “What else, Socrates, but what the man who is going to give you the poison has been telling me for a while: that you should speak as little as possible. He says people get warmer by talking, and one must not do anything like that before giving—
+**Crito:** “What else, Socrates, but what the man who is going to give you the poison has been telling me for a while: that you should speak as little as possible. He says people get warmer by talking, and nothing of that kind should be brought to bear on—
 
 ### 63e
 
