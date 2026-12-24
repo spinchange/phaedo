@@ -2,7 +2,7 @@
 
 ### 73a
 
-**Cebes (continuing):** “—so in this respect too the soul seems to be immortal.”
+**Cebes (continuing):** “This, however, is impossible unless our soul existed somewhere before it came to be in this human form, so in this respect too the soul seems to be immortal.”
 
 Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do not remember them very well just now.”
 
@@ -24,13 +24,13 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “And do we also agree that when knowledge comes to be present in this particular way, it is recollection? What way do I mean? This: if someone, having perceived one thing—whether by seeing it, hearing it, or taking it in through some other sense—not only recognizes that thing but also thinks of another thing, knowledge of which is different and not the same, do we not rightly say that he has recollected the thing whose thought he has had?”
 
-“What do you mean?”
+### 73d
+
+**Simmias:** “What do you mean?”
 
 “For example, the knowledge of a person is surely different from the knowledge of a lyre.”
 
 “Of course.”
-
-### 73d
 
 **Socrates (continuing):** “You know, don’t you, that lovers have this experience: when they see a lyre, a cloak, or anything else the beloved is accustomed to use, they recognize the lyre and take in their thought the image of the boy whose lyre it is. That is recollection. Just as someone who sees Simmias often recollects Cebes, and there are countless other such cases.”
 
@@ -46,11 +46,11 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “Certainly.”
 
-### 74a
-
 **Socrates (continuing):** “And on seeing a picture of Simmias, can one recollect Simmias himself?”
 
-“One can,” he said.
+### 74a
+
+**Simmias:** “One can,” he said.
 
 “Then, in all these cases, recollection can arise both from similar things and from dissimilar ones?”
 
@@ -92,9 +92,11 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 **Simmias:** “Yes.”
 
+**Socrates:** “It makes no difference. Whenever, from seeing one thing—”
+
 ### 74d
 
-**Socrates (continuing):** “It makes no difference. Whenever, from seeing one thing, you think of another, whether similar or dissimilar, that must necessarily have been recollection.”
+**Socrates (continuing):** “—you think of another, whether similar or dissimilar, that must necessarily have been recollection.”
 
 “Certainly.”
 
@@ -114,9 +116,11 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “We certainly have.”
 
+**Socrates (continuing):** “Then we must have known the Equal before that time—”
+
 ### 75a
 
-**Socrates (continuing):** “Then we must have known the Equal before that time when, on first seeing equal things, we thought that all these things strive to be like the Equal but fall short of it.”
+**Socrates (continuing):** “—when, on first seeing equal things, we thought that all these things strive to be like the Equal but fall short of it.”
 
 “That is so.”
 
@@ -124,9 +128,11 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “They are the same, Socrates, as far as what the argument aims to show.”
 
+**Socrates (continuing):** “But from the senses, surely, we must think—”
+
 ### 75b
 
-**Socrates (continuing):** “But from the senses, surely, we must think that all the things we perceive strive to be what the Equal itself is, and are inferior to it. Or how do we put it?”
+**Socrates (continuing):** “—that all the things we perceive strive to be what the Equal itself is, and are inferior to it. Or how do we put it?”
 
 “That way.”
 
@@ -148,11 +154,13 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “It seems so.”
 
-“Now, if we acquired it before birth and were born possessing it, then we knew, both before birth and as soon as we were born, not only the Equal and the Greater and the Lesser, but everything of that kind. For our argument now concerns the Equal no more than the Beautiful itself, the Good itself, the Just, the Holy, and—just as I say—everything on which we stamp the phrase ‘what it is itself,’ both when we ask questions and when we give answers. So we must have acquired knowledge of all these things before birth.”
-
-“That is so.”
+“Now, if we acquired it before birth and were born possessing it, then we knew, both before birth and as soon as we were born, not only the Equal and the Greater and the Lesser, but everything of that kind. For our argument now concerns the Equal no more than the Beautiful itself—”
 
 ### 75d
+
+**Socrates (continuing):** “—the Good itself, the Just, the Holy, and—just as I say—everything on which we stamp the phrase ‘what it is itself,’ both when we ask questions and when we give answers. So we must have acquired knowledge of all these things before birth.”
+
+“That is so.”
 
 **Socrates (continuing):** “And if, having acquired it, we did not on each occasion forget it, we would be born always knowing and would know throughout our lives. For knowing means this: to have acquired knowledge of something and not to have lost it. Or do we not call forgetting the loss of knowledge, Simmias?”
 
@@ -164,11 +172,11 @@ Simmias interrupted: “But, Cebes, what are the proofs of this? Remind me; I do
 
 “Certainly.”
 
+### 76a
+
 **Socrates (continuing):** “For it appeared possible that, on perceiving something—seeing it, hearing it, or taking it in through another sense—we could think of something else from it, something we had forgotten, which it was connected with, either by being dissimilar or similar to it. So, as I say, one of two things must be true: either we were born already knowing these things and all of us know them throughout our lives, or those whom we say are learning later do nothing but recollect. Learning, then, would be recollection.”
 
 “That is exactly how it is, Socrates.”
-
-### 76a
 
 **Socrates:** “Which do you choose, Simmias? Were we born knowing—”
 

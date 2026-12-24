@@ -20,11 +20,11 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “No, it is just that.”
 
-**Socrates:** “Then see, my good friend, whether you agree with me about what follows. I think that from this we will better understand what we are investigating.”
+**Socrates:** “Then see, my good friend, whether you agree with me about what follows.”
 
 ### 64d
 
-**Socrates (continuing):** “Does it seem to you fitting for a philosophical man to be seriously concerned with the so-called pleasures of eating and drinking?”
+**Socrates (continuing):** “I think that from this we will better understand what we are investigating. Does it seem to you fitting for a philosophical man to be seriously concerned with the so-called pleasures of eating and drinking?”
 
 **Simmias:** “Not at all, Socrates,” said Simmias.
 
@@ -44,9 +44,11 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “I do.”
 
+**Socrates:** “Then first of all, in such matters, isn’t it clear—”
+
 ### 65a
 
-**Socrates:** “Then first of all, in such matters, isn’t it clear that a philosopher releases his soul from its partnership with the body more than other people do?”
+**Socrates (continuing):** “—that a philosopher releases his soul from its partnership with the body more than other people do?”
 
 **Simmias:** “It seems so.”
 
@@ -62,7 +64,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “Entirely.”
 
-**Socrates (continuing):** “When, then, does the soul touch the truth? For whenever it tries to examine something with the body, it is clear that the body deceives it.”
+**Socrates:** “When, then, does the soul touch the truth? For whenever it tries to examine something with the body, it is clear that the body deceives it.”
 
 ### 65c
 
@@ -84,7 +86,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “It seems so.”
 
-**Socrates (continuing):** “And what about things like these, Simmias? Do we say that there is such a thing as the Just itself, or nothing of the sort?”
+**Socrates:** “And what about things like these, Simmias? Do we say that there is such a thing as the Just itself, or nothing of the sort?”
 
 **Simmias:** “By Zeus, we certainly do.”
 
@@ -104,7 +106,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “Certainly.”
 
-**Socrates (continuing):** “Then who would do this most purely? The one who approaches each thing as much as possible by thought alone, bringing no sight into his thinking, and drawing in no other—”
+**Socrates:** “Then who would do this most purely? The one who approaches each thing as much as possible by thought alone, bringing no sight into his thinking, and drawing in no other—”
 
 ### 66a
 
@@ -140,15 +142,15 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “Absolutely, Socrates.”
 
-### 67c
-
 **Socrates:** “Then, my friend, if this is true, there is good reason to hope that when I arrive where I am going, I will there, if anywhere, adequately attain what we have devoted so much effort to in our past life. So this journey—”
+
+### 67c
 
 **Socrates (continuing):** “—now imposed on me is undertaken with good hope. The same goes for any other man who believes his mind has been prepared and, as it were, purified.”
 
 **Simmias:** “Certainly.”
 
-**Socrates (continuing):** “And isn’t purification just what we have been talking about for some time: separating the soul as much as possible from the body and accustoming it to gather itself together, drawing it in from every part of the body, and to live, as far as it can, both in the present and in the—”
+**Socrates:** “And isn’t purification just what we have been talking about for some time: separating the soul as much as possible from the body and accustoming it to gather itself together, drawing it in from every part of the body, and to live, as far as it can, both in the present and in the—”
 
 ### 67d
 
@@ -164,7 +166,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “It seems so.”
 
-**Socrates (continuing):** “Then, as I said at the beginning, wouldn’t it be ridiculous for a man—”
+**Socrates:** “Then, as I said at the beginning, wouldn’t it be ridiculous for a man—”
 
 ### 67e
 
@@ -172,7 +174,7 @@ Simmias laughed. “By Zeus, Socrates—”
 
 **Simmias:** “Ridiculous indeed. How could it be otherwise?”
 
-**Socrates (continuing):** “So, Simmias, those who practice philosophy rightly are in truth practicing death, and death is least frightening to them of all people. Consider this: if they are at odds in every way with the body and desire to have the soul by itself, wouldn’t it be deeply irrational, when this happens, for them to be afraid and distressed and not—”
+**Socrates:** “So, Simmias, those who practice philosophy rightly are in truth practicing death, and death is least frightening to them of all people. Consider this: if they are at odds in every way with the body and desire to have the soul by itself, wouldn’t it be deeply irrational, when this happens, for them to be afraid and distressed and not—”
 
 ### 68a
 
@@ -192,7 +194,7 @@ Simmias said, “By Zeus, it certainly would.”
 
 **Simmias:** “It is just as you say.”
 
-**Socrates (continuing):** “And doesn’t what is called courage especially belong to those who are disposed in this way, Simmias?”
+**Socrates:** “And doesn’t what is called courage especially belong to those who are disposed in this way, Simmias?”
 
 **Simmias:** “Certainly.”
 
@@ -228,7 +230,7 @@ Simmias said, “By Zeus, it certainly would.”
 
 **Simmias:** “It seems so.”
 
-**Socrates (continuing):** “My dear Simmias, perhaps this is not the right exchange toward virtue: trading pleasures for pleasures, pains for pains, fears for fears, the greater for the smaller, as if they were coins. Perhaps the only right coin, against which all these things must be exchanged, is wisdom.”
+**Socrates:** “My dear Simmias, perhaps this is not the right exchange toward virtue: trading pleasures for pleasures, pains for pains, fears for fears, the greater for the smaller, as if they were coins. Perhaps the only right coin, against which all these things must be exchanged, is wisdom.”
 
 ### 69b
 
@@ -246,10 +248,12 @@ Simmias said, “By Zeus, it certainly would.”
 
 **Socrates (continuing):** “—because I believe I will meet good masters and companions there no less than here. If I have been more persuasive in this defense to you than to the Athenian judges, that would be good.”
 
+**Phaedo:** After Socrates had said this, Cebes took up the conversation. “Socrates, everything else seems well said to me.”
+
 ## Boundary notes
 
 - The opening sentence under 64a begins before the 64a milestone but inside the XML’s 64 section; it is translated in full here, with the milestone falling inside the sentence.
-- English carries the following sentences or clauses across their Greek milestones, shown with an em dash: Simmias’ exclamation (64a–64b); the adornment question (64d–64e); the body-as-partner question (65a–65b); the philosopher’s soul fleeing the body (65c–65d); “what each thing is” (65d–65e); the thought-alone question (65e–66a); the acquisition of wealth (66c–66d); “we have been shown that” (66d–66e); knowledge after death (66e–67a); knowing what is pure (67a–67b); Socrates’ hopeful journey (67b–67c); living now and later (67c–67d); the ridiculousness of fearing death after preparing for it (67d–67e); going gladly to Hades (67e–68a); wisdom found nowhere else but Hades (68a–68b); the evidence that a distressed man is no philosopher (68b–68c); the reply on self-control and the following argument (68c–68d); the claim about courage through fear and Simmias’ assent (68d–68e); the phrase defining lack of self-control (68e–69a); true virtue as purification (69b–69c); the ritual verse (69c–69d); and Socrates’ defense for leaving his companions (69d–69e). These are continuous sentences in English; their continuation is placed after the heading where the Greek continues.
+- Where a milestone falls inside a sentence, the English is divided at the matching point and marked with em dashes. All headings were checked against the Greek milestones on 2026-12-24.
 - The running translation follows the source’s constituted reading and excludes text marked with `<del>`. The marked phrase at 69e means “which gives the many reason to disbelieve.”
 
 ## Queries

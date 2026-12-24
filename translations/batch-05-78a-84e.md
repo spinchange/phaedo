@@ -38,9 +38,11 @@
 
 **Cebes:** “It must remain the same in the same state, Socrates.”
 
+**Socrates:** “And what about the many beautiful things, such as people, horses—”
+
 ### 78e
 
-**Socrates:** “And what about the many beautiful things, such as people, horses, garments, or any other such things; and the many equal things, or all the things that share those names? Do they remain the same, or is the exact opposite true of them: neither with themselves nor with one another do they ever, so to speak, remain in any respect the same?”
+**Socrates (continuing):** “—garments, or any other such things; and the many equal things, or all the things that share those names? Do they remain the same, or is the exact opposite true of them: neither with themselves nor with one another do they ever, so to speak, remain in any respect the same?”
 
 **Cebes:** “These things are like that: they never remain the same.”
 
@@ -86,9 +88,9 @@
 
 **Socrates:** “Then the soul is more like the invisible than the body is, and the body is more like the visible.”
 
-**Cebes:** “Necessarily, Socrates.”
-
 ### 79c
+
+**Cebes:** “Necessarily, Socrates.”
 
 **Socrates:** “And did we not say long ago that when the soul uses the body to examine something—whether by sight, hearing, or some other sense, since examining through the senses is examining through the body—then it is dragged by the body toward things that never remain the same? It wanders, is disturbed, and reels as if drunk, because it is in contact with things of that sort.”
 
@@ -110,9 +112,11 @@
 
 **Cebes:** “It is like the other kind.”
 
+**Socrates:** “Consider this point too: when soul and body are together—”
+
 ### 80a
 
-**Socrates:** “Consider this point too: when soul and body are together, nature assigns to the one the task of serving and being ruled, and to the other that of ruling and mastering. Which, then, seems to you more like the divine, and which like the mortal? Or does it not seem to you that the divine is naturally suited to rule and lead, while the mortal is suited to be ruled and serve?”
+**Socrates (continuing):** “—nature assigns to the one the task of serving and being ruled, and to the other that of ruling and mastering. Which, then, seems to you more like the divine, and which like the mortal? Or does it not seem to you that the divine is naturally suited to rule and lead, while the mortal is suited to be ruled and serve?”
 
 **Cebes:** “It does.”
 
@@ -120,17 +124,19 @@
 
 **Cebes:** “It is clear, Socrates: the soul is like the divine, and the body like the mortal.”
 
-**Socrates:** “Consider, Cebes, whether all that we have said leads to this conclusion: that the soul is most like what is divine, immortal, intelligible, uniform, indissoluble, and always in the same state, while the body is most like what is human, mortal, many-formed, unintelligible, dissoluble, and never in the same state. Have we anything else to say, dear Cebes, to show that this is not so?”
-
-**Cebes:** “No.”
+**Socrates:** “Consider, Cebes, whether all that we have said—”
 
 ### 80b
 
+**Socrates (continuing):** “—leads to this conclusion: that the soul is most like what is divine, immortal, intelligible, uniform, indissoluble, and always in the same state, while the body is most like what is human, mortal, many-formed, unintelligible, dissoluble, and never in the same state. Have we anything else to say, dear Cebes, to show that this is not so?”
+
+**Cebes:** “No.”
+
 **Socrates:** “Then, if these things are so, is it not fitting for the body to be dissolved quickly, while the soul is wholly indissoluble, or nearly so?”
 
-**Cebes:** “Of course.”
-
 ### 80c
+
+**Cebes:** “Of course.”
 
 **Socrates:** “You realize, then, that when a human being dies, the visible part of him—his body, which lies in a visible place and is what we call a corpse, and which is naturally liable to be dissolved, scattered, and dispersed—does not immediately suffer any of this. Rather, it remains for a fairly long time, especially if someone dies with his body in good condition and at a favorable season. The body may shrink and be embalmed, as the bodies embalmed in Egypt are, and almost the whole of it remains for an astonishingly long time—”
 
@@ -144,9 +150,11 @@
 
 ### 80e
 
-**Socrates (continuing):** “Far from it, dear Cebes and Simmias. It is much more like this: if it is released in a pure state, dragging nothing bodily along with it, since during life it willingly shared nothing with the body, but fled from it and gathered itself into itself, having continually practiced this—for this is nothing other than practicing philosophy rightly, and practicing how to be dead with ease; or is that not the practice of death?”
+**Socrates (continuing):** “Far from it, dear Cebes and Simmias. It is much more like this: if it is released in a pure state, dragging nothing bodily along with it, since during life it willingly shared nothing with the body, but fled from it and gathered itself into itself, having continually practiced this—for this is nothing other than practicing philosophy rightly—”
 
 ### 81a
+
+**Socrates (continuing):** “—and practicing how to be dead with ease; or is that not the practice of death?”
 
 **Cebes:** “It certainly is.”
 
@@ -156,9 +164,11 @@
 
 ### 81b
 
-**Socrates:** “But if, I suppose, it is released from the body polluted and impure, because it was always with the body, serving and loving it, bewitched by it through desires and pleasures, until it thinks nothing else is real except what is bodily—what one can touch, see, drink, eat, and use for sex—while what is dim to the eyes and invisible, but intelligible and attainable by philosophy, it has become accustomed to hate, fear, and flee—do you think that such a soul will depart by itself, pure and unmingled?”
+**Socrates:** “But if, I suppose, it is released from the body polluted and impure, because it was always with the body, serving and loving it, bewitched by it through desires and pleasures, until it thinks nothing else is real except what is bodily—what one can touch, see, drink, eat, and use for sex—while what is dim to the eyes and invisible, but intelligible and attainable by philosophy, it has become accustomed to hate, fear, and flee—”
 
 ### 81c
+
+**Socrates (continuing):** “—do you think that such a soul will depart by itself, pure and unmingled?”
 
 **Cebes:** “Not at all.”
 
@@ -166,17 +176,19 @@
 
 **Cebes:** “Certainly.”
 
-**Socrates:** “And we must think, my friend, that this bodily element is heavy, weighty, earthy, and visible. A soul that has it is weighed down and dragged back to the visible region, for fear of the invisible and of Hades. It is said to roll about among tombs and graves, where shadowy apparitions of souls have sometimes been seen. Such apparitions are images produced by souls of this sort: souls not released purely, but still sharing in the visible; that is why they are seen.”
+**Socrates:** “And we must think, my friend, that this bodily element is heavy, weighty, earthy, and visible. A soul that has it is weighed down and dragged back to the visible region, for fear of the invisible and of Hades. It is said to roll about—”
 
 ### 81d
 
+**Socrates (continuing):** “—among tombs and graves, where shadowy apparitions of souls have sometimes been seen. Such apparitions are images produced by souls of this sort: souls not released purely, but still sharing in the visible; that is why they are seen.”
+
 **Cebes:** “That is plausible, Socrates.”
 
-**Socrates:** “It is plausible, Cebes. And these are not the souls of good people, but of bad people, which are compelled to wander around such places, paying the penalty for their former way of life, which was bad. They wander until, through desire for the bodily element that accompanies them, they are bound again into a body.”
+**Socrates:** “It is plausible, Cebes. And these are not the souls of good people, but of bad people, which are compelled to wander around such places, paying the penalty for their former way of life, which was bad. They wander until—”
 
 ### 81e
 
-**Socrates (continuing):** “And, as one would expect, they are bound into characters of the sort they happened to have practiced in life.”
+**Socrates (continuing):** “—through desire for the bodily element that accompanies them, they are bound again into a body. And, as one would expect, they are bound into characters of the sort they happened to have practiced in life.”
 
 **Cebes:** “What sorts do you mean, Socrates?”
 
@@ -196,9 +208,11 @@
 
 **Cebes:** “Clear, of course. How could it not be?”
 
+**Socrates:** “So the happiest among these, and those who go to the best place—”
+
 ### 82b
 
-**Socrates:** “So the happiest among these, and those who go to the best place, are those who have practiced the popular and civic virtue they call self-control and justice, which comes from habit and practice, without philosophy or understanding.”
+**Socrates (continuing):** “—are those who have practiced the popular and civic virtue they call self-control and justice, which comes from habit and practice, without philosophy or understanding.”
 
 **Cebes:** “How are they the happiest?”
 
@@ -206,9 +220,11 @@
 
 **Cebes:** “Likely.”
 
+**Socrates:** “But it is not permitted for one who has not practiced philosophy—”
+
 ### 82c
 
-**Socrates:** “But it is not permitted for one who has not practiced philosophy and has not departed wholly pure to reach the company of the gods; only the lover of learning may do so. For these reasons, my friends Simmias and Cebes, those who practice philosophy rightly abstain from all bodily desires, endure them, and do not surrender themselves to them—not because they fear the ruin of their household or poverty, as most people do, those who love money; nor do they abstain because they fear disgrace and disrepute from wickedness, as those who love power and honor do.”
+**Socrates (continuing):** “—and has not departed wholly pure to reach the company of the gods; only the lover of learning may do so. For these reasons, my friends Simmias and Cebes, those who practice philosophy rightly abstain from all bodily desires, endure them, and do not surrender themselves to them—not because they fear the ruin of their household or poverty, as most people do, those who love money; nor do they abstain because they fear disgrace and disrepute from wickedness, as those who love power and honor do.”
 
 **Cebes:** “That would not be fitting, Socrates.”
 
@@ -230,11 +246,11 @@
 
 ### 83b
 
-**Socrates (continuing):** “—and to trust no one else, but itself alone, whenever, by itself, it understands something that is itself by itself among the things that are. Whatever it examines through other means, something that differs from one setting to another, it must count as in no way true. What is of that sort is perceptible and visible; what the soul itself sees is intelligible and invisible. The soul of the true philosopher, believing it must not oppose this release, therefore abstains, as far as it can, from pleasures, desires, and pains.”
+**Socrates (continuing):** “—and to trust no one else, but itself alone, whenever, by itself, it understands something that is itself by itself among the things that are. Whatever it examines through other means, something that differs from one setting to another, it must count as in no way true. What is of that sort is perceptible and visible; what the soul itself sees is intelligible and invisible. The soul of the true philosopher, believing it must not oppose this release, therefore abstains, as far as it can, from pleasures, desires, and pains. It reasons that whenever someone feels intense pleasure, fear, or desire, he suffers no such great harm from them—”
 
 ### 83c
 
-**Socrates (continuing):** “It reasons that whenever someone feels intense pleasure, fear, or desire, he suffers no such great harm from them as one might think—for example, by falling ill or spending money because of his desires. Rather, he suffers the greatest and most extreme of evils, and does not reckon it as such.”
+**Socrates (continuing):** “—as one might think—for example, by falling ill or spending money because of his desires. Rather, he suffers the greatest and most extreme of evils, and does not reckon it as such.”
 
 **Cebes:** “What is that, Socrates?”
 
@@ -248,9 +264,11 @@
 
 **Cebes:** “How so?”
 
-**Socrates:** “Because each pleasure and pain, like a nail, pins the soul to the body, fastens it there, and makes it bodily in character, so that it believes true whatever the body says is true. From sharing the body’s beliefs and taking pleasure in the same things, it is compelled, I think, to acquire the same ways and habits, and to become the sort of thing that can never arrive in Hades in a pure state. Instead it leaves full of body, and so soon falls again into another body and grows into it as if sown; as a result, it has no share in the company of the divine, pure, and uniform.”
+**Socrates:** “Because each pleasure and pain, like a nail, pins the soul to the body, fastens it there, and makes it bodily in character, so that it believes true whatever the body says is true. From sharing the body’s beliefs and taking pleasure in the same things, it is compelled, I think, to acquire the same ways and habits, and to become the sort of thing that can never arrive in Hades in a pure state. Instead it leaves full of body, and so soon falls again—”
 
 ### 83e
+
+**Socrates (continuing):** “—into another body and grows into it as if sown; as a result, it has no share in the company of the divine, pure, and uniform.”
 
 **Cebes:** “You speak most truly, Socrates.”
 
@@ -268,17 +286,19 @@
 
 ### 84c
 
-After Socrates had said this, there was a long silence. Socrates himself, as it seemed, was still absorbed in the argument he had just given, and so were most of us. But Cebes and Simmias spoke quietly to one another. Socrates noticed and asked, “What is it? Do you think what has been said is inadequate? It certainly leaves many doubts and objections, if someone is to examine it thoroughly. If you are considering something else, I have nothing to say; but if you are puzzled about any of these points, do not hesitate to speak and go through them yourselves, if you think they could be stated better. And take me along too, if you think we can make more progress together.”
+**Phaedo:** After Socrates had said this, there was a long silence. Socrates himself, as it seemed, was still absorbed in the argument he had just given, and so were most of us. But Cebes and Simmias spoke quietly to one another. Socrates noticed and asked, “What is it? Do you think what has been said is inadequate? It certainly leaves many doubts and objections, if someone is to examine it thoroughly. If you are considering something else, I have nothing to say; but if you are puzzled about any of these points, do not hesitate to speak—”
 
 ### 84d
 
+**Socrates (continuing):** “—and go through them yourselves, if you think they could be stated better. And take me along too, if you think we can make more progress together.”
+
 **Simmias:** “Socrates, I will tell you the truth. For some time each of us has been troubled and has been urging the other to ask, because we want to hear, but hesitate to cause you trouble in case it is unpleasant to you in your present misfortune.”
 
-Socrates heard him, laughed softly, and said, “Dear me, Simmias, I would have a hard time persuading other people that I do not regard my present lot as a misfortune, when I cannot even persuade you. You are afraid that I am in a more difficult state of mind now than in my earlier life; and it seems you think me a poorer prophet than the swans—
+Socrates heard him, laughed softly, and said, “Dear me, Simmias, I would have a hard time persuading other people—”
 
 ### 84e
 
-**Socrates (continuing):** “—which, when they realize they must die, sing, and even in—”
+**Socrates (continuing):** “—that I do not regard my present lot as a misfortune, when I cannot even persuade you. You are afraid that I am in a more difficult state of mind now than in my earlier life; and it seems you think me a poorer prophet than the swans, which, when they realize they must die, sing, and even in—”
 
 ## Queries
 

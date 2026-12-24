@@ -1,10 +1,10 @@
 ### 70a
 
-**Phaedo:** After Socrates had said this, Cebes took up the conversation. “Socrates, everything else seems well said to me. But what you say about the soul leaves people very doubtful: perhaps, once it has left the body, it is nowhere anymore, but is destroyed and perishes on the very day a person dies. As soon as it leaves the body, it goes out like a breath or smoke, scatters, flies away, and is nowhere at all. If it were somewhere on its own, gathered together and freed from the evils you just described, there would be a great and fine hope, that what you say is true—”
+**Cebes (continuing):** “But what you say about the soul leaves people very doubtful: perhaps, once it has left the body, it is nowhere anymore, but is destroyed and perishes on the very day a person dies. As soon as it leaves the body, it goes out like a breath or smoke, scatters, flies away, and is nowhere at all. If it were somewhere on its own, gathered together and freed from the evils you just described, there would be a great and fine hope—”
 
 ### 70b
 
-**Cebes (continuing):** “—but perhaps this needs no small amount of reassurance and proof: that the soul exists after a person has died, and has some power and understanding.”
+**Cebes (continuing):** “—that what you say is true—but perhaps this needs no small amount of reassurance and proof: that the soul exists after a person has died, and has some power and understanding.”
 
 **Socrates:** “What you say is true, Cebes. So what should we do? Shall we discuss these very questions, and whether it is likely things are so or not?”
 
@@ -30,11 +30,13 @@
 
 **Socrates (continuing):** “Let us see whether everything comes about this way: opposites from their opposites, wherever there is such a relation. For example, the beautiful is surely opposite to the ugly, the just to the unjust, and so with countless other things. Let us consider whether anything that has an opposite must come to be from nowhere else than from its opposite. For instance, when something becomes larger, must it first have been smaller and then become larger?”
 
-### 71a
-
 **Cebes:** “Yes.”
 
-**Socrates:** “And when something becomes smaller, must it first have been larger and then become smaller?”
+**Socrates:** “And when something becomes smaller, must it first have been larger—”
+
+### 71a
+
+**Socrates (continuing):** “—and then become smaller?”
 
 **Cebes:** “That is so.”
 
@@ -163,8 +165,6 @@
 **Socrates (continuing):** “—exist.”
 
 **Cebes:** “And indeed, Socrates, even according to that other argument you often make, if it is true—that learning is in fact nothing other than recollection—then surely we must have learned at some earlier time what we now recollect.”
-
-**Cebes (continuing):** “This, however, is impossible unless our soul existed somewhere before it came to be in this human form—”
 
 ## Terminology and style notes
 

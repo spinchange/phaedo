@@ -40,9 +40,9 @@
 
 **Phaedo:** I am free, and I will try to tell you. Remembering Socrates, whether speaking myself or listening to someone else, is always the greatest pleasure for me.
 
-### 58e
-
 **Echecrates:** And you have other listeners like that, Phaedo. So try to go through everything as carefully as you can.
+
+### 58e
 
 **Phaedo:** I had a remarkable experience while I was there. I felt no pity, as one might expect to feel when present at the death of a close friend. The man seemed happy to me, Echecrates, both in his character and in his words. He met his end so fearlessly and nobly that I felt that not even on his way to Hades was he going without divine favor, and that once there he would fare well, as surely as anyone ever has.
 
@@ -88,9 +88,11 @@
 
 **Phaedo (continuing):** —when we left the prison in the evening, we learned that the ship had arrived from Delos. So we told one another to come to our usual place as early as possible. We arrived, and the doorkeeper—the same man who usually answered the door—came out and told us to wait and not go in until he gave the word. “The Eleven are taking off Socrates’ chains,” he said, “and telling him that he is to die today.”
 
+**Phaedo (continuing):** He did not keep us waiting long. He came back and told us to go in. When we entered—
+
 ### 60a
 
-**Phaedo (continuing):** He did not keep us waiting long. He came back and told us to go in. When we entered, we found Socrates just released from his chains. Xanthippe—you know her—was sitting beside him with their child in her arms. When she saw us, she cried out and said the sort of thing women commonly say: “Socrates, this is the last time your friends will speak with you, and you with them.” Socrates looked at Crito and said, “Crito, have someone take her home.” Some of Crito’s people led her away, crying out and beating her breast.
+**Phaedo (continuing):** —we found Socrates just released from his chains. Xanthippe—you know her—was sitting beside him with their child in her arms. When she saw us, she cried out and said the sort of thing women commonly say: “Socrates, this is the last time your friends will speak with you, and you with them.” Socrates looked at Crito and said, “Crito, have someone take her home.” Some of Crito’s people led her away, crying out and beating her breast.
 
 ### 60b
 
@@ -106,9 +108,11 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 **Cebes (continuing):** “—your poems, the ones in which you versified Aesop’s fables and composed the prelude to Apollo. Several people have already asked me about them, and very recently Evenus too. He wanted to know what you had in mind when you composed them after you came here, though you had never composed anything before. So if you care that I should have an answer ready for Evenus when he asks me again—and I know he will—tell me what I should say.”
 
-**Socrates:** “Then tell him the truth, Cebes: I did not compose these poems to rival him or his poetry—I knew that would not be easy—but to test what certain dreams meant, and to clear myself, in case this, after all, was the music they were telling me to make.
+**Socrates:** “Then tell him the truth, Cebes: I did not compose these poems to rival him or his poetry—”
 
 ### 60e
+
+**Socrates (continuing):** “—I knew that would not be easy—but to test what certain dreams meant, and to clear myself, in case this, after all, was the music they were telling me to make.
 
 **Socrates (continuing):** “The dreams were something like this. Throughout my life the same dream had often visited me, appearing at different times in different forms, but always saying the same thing: ‘Socrates, make music and work at it.’ And in earlier times I took what I was doing to be the dream’s counsel to me—
 
@@ -118,9 +122,11 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 ### 61b
 
-**Socrates (continuing):** “—by composing poems and obeying the dream. So first I composed a poem for the god whose festival was being celebrated. After that, I reflected that a poet, if he is really going to be a poet, must compose stories rather than arguments, and that I myself was not a maker of stories. So I took the fables of Aesop that I had at hand and knew, and put the first ones I came upon into verse. Tell Evenus this, Cebes, and wish him well; tell him to follow me as soon as possible, if he has any sense. I am leaving today, it seems; that is what the Athenians command.”
+**Socrates (continuing):** “—by composing poems and obeying the dream. So first I composed a poem for the god whose festival was being celebrated. After that, I reflected that a poet, if he is really going to be a poet, must compose stories rather than arguments, and that I myself was not a maker of stories. So I took the fables of Aesop that I had at hand and knew, and put the first ones I came upon into verse. Tell Evenus this, Cebes, and wish him well; tell him to follow me as soon as possible, if he has any sense.”
 
 ### 61c
+
+**Socrates (continuing):** “I am leaving today, it seems; that is what the Athenians command.”
 
 **Simmias:** “What a message you are sending, Socrates, to Evenus! I have met the man many times, and from what I can tell, he will not willingly follow you at all.”
 
@@ -128,9 +134,11 @@ Cebes broke in: “By Zeus, Socrates, you did well to remind me. There is someth
 
 **Simmias:** “I think he is.”
 
-**Socrates:** “Then Evenus will be willing, and so will anyone who properly shares in this pursuit. Yet perhaps he will not use force on himself, for they say that is not permitted.” As he said this, he let his legs down to the ground and sat up. From then on he continued the conversation in that position.
+**Socrates:** “Then Evenus will be willing, and so will anyone who properly shares in this pursuit. Yet perhaps he will not use force on himself, for they say that is not permitted.” As he said this—
 
 ### 61d
+
+**Phaedo (continuing):** —he let his legs down to the ground and sat up. From then on he continued the conversation in that position.
 
 **Cebes:** “How do you mean this, Socrates—that it is not permitted to use force on oneself, while the philosopher would be willing to follow someone who is dying?”
 
@@ -166,11 +174,11 @@ Cebes gave a quiet laugh and said in his own dialect, “Zeus knows!”
 
 **Socrates:** “Perhaps, then, in this way it is not irrational that one must not kill oneself before a god sends some necessity, such as the one now upon us.”
 
-**Cebes:** “That seems likely, at least. But what you were saying just now—that philosophers would readily be willing to die—seems strange, Socrates, if what we said just now is reasonable: that a god cares for us and we are his possessions.”
+**Cebes:** “That seems likely, at least. But what you were saying just now—that philosophers would readily be willing—”
 
 ### 62d
 
-**Cebes (continuing):** “For it makes no sense that the wisest people should not resent leaving this service, where the gods—the best possible overseers—supervise them. Surely they do not think they will take better care of themselves once they are free. A foolish person might perhaps think this: that he should run away—”
+**Cebes (continuing):** “—to die—seems strange, Socrates, if what we said just now is reasonable: that a god cares for us and we are his possessions. For it makes no sense that the wisest people should not resent leaving this service, where the gods—the best possible overseers—supervise them. Surely they do not think they will take better care of themselves once they are free. A foolish person might perhaps think this: that he should run away—”
 
 ### 62e
 
@@ -194,9 +202,9 @@ Cebes gave a quiet laugh and said in his own dialect, “Zeus knows!”
 
 **Socrates (continuing):** “But as it is, know well that I hope to join good men—and I would not insist too strongly on that. But that I will join gods who are very good masters, know well that I would insist on this, if on anything of that kind. For this reason I do not resent it in the same way, but am hopeful that there is something for the dead, and, as has long been said, that it is much better for the good than for the bad.”
 
-### 63d
-
 **Simmias:** “What then, Socrates? Do you mean to go away keeping this thought to yourself, or will you share it with us?”
+
+### 63d
 
 **Simmias (continuing):** “I think this is a good we can share, and at the same time it will serve as your defense if you persuade us of what you say.”
 
